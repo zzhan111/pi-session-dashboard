@@ -1,0 +1,47 @@
+{
+  "name": "pi-session-dashboard",
+  "version": "0.1.0",
+  "description": "/dashboard for pi: every session in one panel, with live status across processes, previews, resume and send-a-prompt. Optional Herdr integration.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "dashboard",
+    "sessions",
+    "multi-agent",
+    "herdr",
+    "worktree"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/dashboard/index.ts"
+    ]
+  },
+  "files": [
+    "extensions",
+    "docs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-vm-modules --experimental-transform-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test --test-timeout=180000 test/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.5.0"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zzhan111/pi-session-dashboard.git"
+  }
+}
