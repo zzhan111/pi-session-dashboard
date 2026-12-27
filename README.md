@@ -23,7 +23,7 @@ Select one to preview its working directory, Git branch and dirty state, last pr
 ## Install
 
 ```bash
-pi install npm:pi-session-dashboard
+pi install git:github.com/zzhan111/pi-session-dashboard
 ```
 
 Then `/reload` and run `/dashboard`. Every pi process you want to see live needs this extension loaded.

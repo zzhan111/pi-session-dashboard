@@ -23,7 +23,7 @@
 ## 安装
 
 ```bash
-pi install npm:pi-session-dashboard
+pi install git:github.com/zzhan111/pi-session-dashboard
 ```
 
 然后 `/reload`，运行 `/dashboard`。想在面板里实时看到的每个 pi 进程都要加载本扩展。
